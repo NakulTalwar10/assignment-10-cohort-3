@@ -68,15 +68,15 @@ const Login = () => {
             your wallet happy.
           </p>
           <div className="grid grid-cols-3 gap-2 sm:gap-4 mt-8 sm:mt-12">
-            <div className="bg-white/4 border border-white rounded-xl sm:rounded-2xl p-3 sm:p-4 text-center">
+            <div className="bg-white/4 border border-white/8 rounded-xl sm:rounded-2xl p-3 sm:p-4 text-center">
               <p className="font-heading font-bold text-lg sm:text-xl text-[#c8f400]">20K+</p>
               <p className="text-white/40 text-[10px] sm:text-xs font-body mt-1">Products</p>
             </div>
-            <div className="bg-white/4 border border-white rounded-xl sm:rounded-2xl p-3 sm:p-4 text-center">
+            <div className="bg-white/4 border border-white/8 rounded-xl sm:rounded-2xl p-3 sm:p-4 text-center">
               <p className="font-heading font-bold text-lg sm:text-xl text-[#c8f400]">50K+</p>
               <p className="text-white/40 text-[10px] sm:text-xs font-body mt-1">Users</p>
             </div>
-            <div className="bg-white/4 border border-white rounded-xl sm:rounded-2xl p-3 sm:p-4 text-center">
+            <div className="bg-white/4 border border-white/8 rounded-xl sm:rounded-2xl p-3 sm:p-4 text-center">
               <p className="font-heading font-bold text-lg sm:text-xl text-[#c8f400]">4.9★</p>
               <p className="text-white/40 text-[10px] sm:text-xs font-body mt-1">Rating</p>
             </div>

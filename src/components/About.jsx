@@ -28,7 +28,7 @@ const About = () => {
           </p>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mb-12 sm:mb-16">
-          <div className="bg-[#111] border border-white rounded-2xl p-4 sm:p-5 text-center">
+          <div className="bg-[#111] border border-white/8 rounded-2xl p-4 sm:p-5 text-center">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="20"
@@ -49,7 +49,7 @@ const About = () => {
             <p className="font-heading font-bold text-xl sm:text-2xl text-white">20K+</p>
             <p className="text-white/30 text-[10px] sm:text-xs font-body mt-1">Products</p>
           </div>
-          <div className="bg-[#111] border border-white rounded-2xl p-4 sm:p-5 text-center">
+          <div className="bg-[#111] border border-white/8 rounded-2xl p-4 sm:p-5 text-center">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="20"
@@ -70,7 +70,7 @@ const About = () => {
             <p className="font-heading font-bold text-xl sm:text-2xl text-white">50K+</p>
             <p className="text-white/30 text-[10px] sm:text-xs font-body mt-1">Happy Customers</p>
           </div>
-          <div className="bg-[#111] border border-white rounded-2xl p-4 sm:p-5 text-center">
+          <div className="bg-[#111] border border-white/8 rounded-2xl p-4 sm:p-5 text-center">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="20"
@@ -88,7 +88,7 @@ const About = () => {
             <p className="font-heading font-bold text-xl sm:text-2xl text-white">4.9</p>
             <p className="text-white/30 text-[10px] sm:text-xs font-body mt-1">Avg. Rating</p>
           </div>
-          <div className="bg-[#111] border border-white rounded-2xl p-4 sm:p-5 text-center">
+          <div className="bg-[#111] border border-white/8 rounded-2xl p-4 sm:p-5 text-center">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="20"
@@ -111,7 +111,7 @@ const About = () => {
             <p className="text-white/30 text-[10px] sm:text-xs font-body mt-1">On-time Delivery</p>
           </div>
         </div>
-        <div className="bg-[#111] border border-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-10 mb-10 sm:mb-12">
+        <div className="bg-[#111] border border-white/8 rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-10 mb-10 sm:mb-12">
           <h2 className="font-heading font-bold text-xl sm:text-2xl mb-4">Our Story</h2>
           <div className="space-y-4 text-white/50 font-body text-sm leading-relaxed">
             <p>
@@ -137,7 +137,7 @@ const About = () => {
             What We Stand For
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-            <div className="bg-[#111] border border-white hover:border-[#c8f400]/25 rounded-2xl p-5 sm:p-6 transition-all duration-200 flex gap-4">
+            <div className="bg-[#111] border border-white/8 hover:border-[#c8f400]/25 rounded-2xl p-5 sm:p-6 transition-all duration-200 flex gap-4">
               <div className="w-10 h-10 bg-[#c8f400]/10 rounded-xl flex items-center justify-center shrink-0">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -165,7 +165,7 @@ const About = () => {
                 </p>
               </div>
             </div>
-            <div className="bg-[#111] border border-white hover:border-[#c8f400]/25 rounded-2xl p-5 sm:p-6 transition-all duration-200 flex gap-4">
+            <div className="bg-[#111] border border-white/8 hover:border-[#c8f400]/25 rounded-2xl p-5 sm:p-6 transition-all duration-200 flex gap-4">
               <div className="w-10 h-10 bg-[#c8f400]/10 rounded-xl flex items-center justify-center shrink-0">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -196,7 +196,7 @@ const About = () => {
                 </p>
               </div>
             </div>
-            <div className="bg-[#111] border border-white hover:border-[#c8f400]/25 rounded-2xl p-5 sm:p-6 transition-all duration-200 flex gap-4">
+            <div className="bg-[#111] border border-white/8 hover:border-[#c8f400]/25 rounded-2xl p-5 sm:p-6 transition-all duration-200 flex gap-4">
               <div className="w-10 h-10 bg-[#c8f400]/10 rounded-xl flex items-center justify-center shrink-0">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -226,7 +226,7 @@ const About = () => {
                 </p>
               </div>
             </div>
-            <div className="bg-[#111] border border-white hover:border-[#c8f400]/25 rounded-2xl p-5 sm:p-6 transition-all duration-200 flex gap-4">
+            <div className="bg-[#111] border border-white/8 hover:border-[#c8f400]/25 rounded-2xl p-5 sm:p-6 transition-all duration-200 flex gap-4">
               <div className="w-10 h-10 bg-[#c8f400]/10 rounded-xl flex items-center justify-center shrink-0">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -259,7 +259,7 @@ const About = () => {
             Meet the Team
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
-            <div className="bg-[#111] border border-white rounded-2xl p-4 sm:p-5 text-center">
+            <div className="bg-[#111] border border-white/8 rounded-2xl p-4 sm:p-5 text-center">
               <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#c8f400] text-black rounded-2xl flex items-center justify-center font-heading font-bold text-lg sm:text-xl mx-auto mb-3">
                 A
               </div>
@@ -268,7 +268,7 @@ const About = () => {
               </p>
               <p className="text-white/30 text-[10px] sm:text-xs mt-0.5">Founder & CEO</p>
             </div>
-            <div className="bg-[#111] border border-white rounded-2xl p-4 sm:p-5 text-center">
+            <div className="bg-[#111] border border-white/8 rounded-2xl p-4 sm:p-5 text-center">
               <div className="w-10 h-10 sm:w-12 sm:h-12 bg-blue-500 text-white rounded-2xl flex items-center justify-center font-heading font-bold text-lg sm:text-xl mx-auto mb-3">
                 P
               </div>
@@ -277,7 +277,7 @@ const About = () => {
               </p>
               <p className="text-white/30 text-[10px] sm:text-xs mt-0.5">Head of Product</p>
             </div>
-            <div className="bg-[#111] border border-white rounded-2xl p-4 sm:p-5 text-center">
+            <div className="bg-[#111] border border-white/8 rounded-2xl p-4 sm:p-5 text-center">
               <div className="w-10 h-10 sm:w-12 sm:h-12 bg-purple-500 text-white rounded-2xl flex items-center justify-center font-heading font-bold text-lg sm:text-xl mx-auto mb-3">
                 R
               </div>
@@ -286,7 +286,7 @@ const About = () => {
               </p>
               <p className="text-white/30 text-[10px] sm:text-xs mt-0.5">Lead Engineer</p>
             </div>
-            <div className="bg-[#111] border border-white rounded-2xl p-4 sm:p-5 text-center">
+            <div className="bg-[#111] border border-white/8 rounded-2xl p-4 sm:p-5 text-center">
               <div className="w-10 h-10 sm:w-12 sm:h-12 bg-rose-500 text-white rounded-2xl flex items-center justify-center font-heading font-bold text-lg sm:text-xl mx-auto mb-3">
                 S
               </div>

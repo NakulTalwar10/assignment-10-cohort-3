@@ -283,7 +283,7 @@ const ProductPage = () => {
           </div>
 
           <div className="grid grid-cols-3 gap-2 sm:gap-3 mt-8 sm:mt-10">
-            <div className="bg-white/3 border border-white rounded-xl sm:rounded-2xl p-2 sm:p-3 text-center">
+            <div className="bg-white/3 border border-white/8 rounded-xl sm:rounded-2xl p-2 sm:p-3 text-center">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="16"
@@ -307,7 +307,7 @@ const ProductPage = () => {
               </p>
               <p className="text-white/25 text-[9px] sm:text-[10px] font-body">On orders $50+</p>
             </div>
-            <div className="bg-white/3 border border-white rounded-xl sm:rounded-2xl p-2 sm:p-3 text-center">
+            <div className="bg-white/3 border border-white/8 rounded-xl sm:rounded-2xl p-2 sm:p-3 text-center">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="16"
@@ -327,7 +327,7 @@ const ProductPage = () => {
               </p>
               <p className="text-white/25 text-[9px] sm:text-[10px] font-body">256-bit SSL</p>
             </div>
-            <div className="bg-white/3 border border-white rounded-xl sm:rounded-2xl p-2 sm:p-3 text-center">
+            <div className="bg-white/3 border border-white/8 rounded-xl sm:rounded-2xl p-2 sm:p-3 text-center">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="16"

@@ -66,7 +66,7 @@ const Home = () => {
 
   return (
     <div className="px-4 sm:px-8 md:px-12 lg:px-16 py-4 sm:py-6 lg:py-8">
-      <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#111111] border border-white p-6 sm:p-8 lg:p-12 mb-8 sm:mb-10">
+      <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#111111] border border-white/8 p-6 sm:p-8 lg:p-12 mb-8 sm:mb-10">
         <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 sm:gap-8">
           <div className="w-full lg:w-auto">
             <p className="text-[#89b005] text-xs sm:text-sm font-body tracking-widest uppercase mb-2 sm:mb-3">
@@ -118,7 +118,7 @@ const Home = () => {
                 Products Available
               </p>
             </div>
-            <div className="bg-white/4 border border-white rounded-2xl px-4 sm:px-6 py-3 sm:py-4 text-center flex-1 lg:flex-none">
+            <div className="bg-white/4 border border-white/8 rounded-2xl px-4 sm:px-6 py-3 sm:py-4 text-center flex-1 lg:flex-none">
               <p className="font-heading font-bold text-xl sm:text-2xl text-white">Free</p>
               <p className="text-white/40 text-[10px] sm:text-xs font-body mt-1">
                 Delivery on ₹999+

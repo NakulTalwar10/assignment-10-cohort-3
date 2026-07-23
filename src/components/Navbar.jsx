@@ -42,7 +42,7 @@ const Navbar = () => {
     <>
       <div
         className={`px-4 sm:px-8 md:px-12 lg:px-16 py-3 sm:py-4 flex justify-between items-center bg-black fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled ? "border-b border-white" : "border-b border-transparent"
+          scrolled ? "border-b border-white/8" : "border-b border-transparent"
         }`}
       >
         <button onClick={() => navigate("/home")} className="flex items-center gap-2 cursor-pointer shrink-0">
